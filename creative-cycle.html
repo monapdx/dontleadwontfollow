@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Creative Cycle</title><style>body{margin:0;background:#0b0b0b;display:grid;min-height:100vh;place-items:center}.creative-cycle{color:#f5dada;font:clamp(7px,2.4vw,16px)/2.2 Consolas,monospace;white-space:pre;margin:0;padding:12px}.spin,.done{color:#ff303e}.filled{color:#d71935}.empty{color:#57202a}</style><pre class="creative-cycle" id="creative-cycle" role="img" aria-label="Create, Publish, Remix, Start Over: repeating creative cycle"></pre><script>
+// Adapted from the MIT-licensed ASCII Magic Progress Loader concept:
+// https://www.ascii-magic.com/ascii/progress-loader
+const tasks=[['Create',3.1],['Publish',4.3],['Remix',5.7],['Start Over',7.2]];
+const spin='⠋⠙⠹⠸⠼⠴⠦⠧⠇⠏', start=performance.now();
+const loader=document.getElementById('creative-cycle');
+function draw(){const t=(performance.now()-start)/1000;loader.innerHTML=tasks.map(([name,d],i)=>{const p=Math.min(1,(t%9)/d),n=Math.round(p*30);return `<span class="spin">${p===1?'✓':spin[Math.floor(t*12+i)%spin.length]}</span> ${name.padEnd(11)} <span class="${p===1?'done':'filled'}">${'█'.repeat(n)}</span><span class="empty">${'░'.repeat(30-n)}</span> ${String(Math.round(p*100)).padStart(3)}%`;}).join('\n');}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches){loader.textContent=tasks.map(([name])=>'✓ '+name.padEnd(11)+' '+'█'.repeat(30)+' 100%').join('\n');}else{draw();setInterval(draw,1000/15);}
+</script></html>
