@@ -41,13 +41,7 @@
   },
   {
     "category": "Audio & video",
-    "links": [
-      {
-        "name": "OBS Studio",
-        "url": "https://obsproject.com/",
-        "description": "Screen recording and live streaming."
-      }
-    ]
+    "links": []
   },
   {
     "category": "Web resources",
