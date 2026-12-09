@@ -46,11 +46,6 @@
         "name": "OBS Studio",
         "url": "https://obsproject.com/",
         "description": "Screen recording and live streaming."
-      },
-      {
-        "name": "ScreenToGif",
-        "url": "https://www.screentogif.com/",
-        "description": "Screen capture and animated GIF editing."
       }
     ]
   },
