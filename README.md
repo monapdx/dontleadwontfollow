@@ -4,6 +4,9 @@
 
 <img src="https://raw.githubusercontent.com/monapdx/dontleadwontfollow/acb43143a5ee5ff9f4e06a7213d2c119282c1559/dontleadwontfollow-animated.svg">
 
+⫷ 𝐎𝐁𝐒𝐈𝐃𝐈𝐀𝐍 ⫸ ⫷ 𝐆𝐀𝐌𝐄𝐒 ⫸ ⫷ 𝐋𝐎𝐆 ⫸ ⫷ 𝐆𝐀𝐌𝐄𝐒 ⫸
+
+
 [Visit the website →](https://dontleadwontfollow.com/)
 
 An independent internet territory by [Ash](https://github.com/monapdx). Part portfolio, part playground, part experiment in what a personal website can be when it doesn't have to conform to a template.
