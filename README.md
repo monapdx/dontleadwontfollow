@@ -25,7 +25,7 @@ The website itself is an experiment in modular design. Rather than settling on a
 
 Each mutation presents the same content through a different visual language. Animated SVG banners and interactive details give each design a life of its own. The selected mutation is remembered locally between visits.
 
-## Under the hood
+## 𝐔𝐍𝐃𝐄𝐑 𝐓𝐇𝐄 𝐇𝐎𝐎𝐃
 
 - HTML, CSS and vanilla JavaScript
 - Animated SVG and GIF assets
@@ -37,15 +37,10 @@ Each mutation presents the same content through a different visual language. Ani
 
 No framework or build process is required for the homepage. To explore it locally, clone the repository and open `index.html` in a browser, or serve the directory with a local static web server.
 
-## Philosophy
+## 𝐏𝐇𝐈𝐋𝐎𝐒𝐎𝐏𝐇𝐘
 
 Nothing is inherently bound to its current form. A website can be a collection of interchangeable parts, an evolving experiment, or simply a place to put things that have no obvious place elsewhere.
 
 The independent web is worth keeping weird, personal and open to experimentation.
 
 **Made without permission. Yours to reinterpret.**
-
-## Elsewhere
-
-- [dontleadwontfollow.com](https://dontleadwontfollow.com/)
-- [GitHub / monapdx](https://github.com/monapdx)
