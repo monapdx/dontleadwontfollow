@@ -23,7 +23,13 @@
   },
   {
     "category": "Web resources",
-    "links": []
+    "links": [
+      {
+        "name": "Hyperlink Academy",
+        "url": "https://hyperlink.academy/",
+        "description": ""
+      }
+    ]
   },
   {
     "category": "Miscellaneous",
