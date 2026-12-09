@@ -44,6 +44,12 @@
   },
   {
     "category": "Creative",
-    "links": []
+    "links": [
+      {
+        "name": "Snap Tiles",
+        "url": "https://mizzi.com/snaptiles/",
+        "description": ""
+      }
+    ]
   }
 ]
