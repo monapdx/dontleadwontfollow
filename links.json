@@ -51,11 +51,6 @@
         "name": "ScreenToGif",
         "url": "https://www.screentogif.com/",
         "description": "Screen capture and animated GIF editing."
-      },
-      {
-        "name": "Audacity",
-        "url": "https://www.audacityteam.org/",
-        "description": "Audio recording and editing."
       }
     ]
   },
