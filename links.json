@@ -16,13 +16,7 @@
   },
   {
     "category": "Design & graphics",
-    "links": [
-      {
-        "name": "GIMP",
-        "url": "https://www.gimp.org/",
-        "description": "Free and open-source image editor."
-      }
-    ]
+    "links": []
   },
   {
     "category": "Writing & organization",
