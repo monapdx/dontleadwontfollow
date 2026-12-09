@@ -24,6 +24,8 @@ jobs:
           cp *.html *.json *.xml CNAME _site/
           cp -R assets _site/
       - run: python3 scripts/render-blog.py
+      - run: python3 -m pip install requests
+      - run: python3 scripts/send-webmentions.py --render
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -36,3 +38,26 @@ jobs:
     steps:
       - uses: actions/deploy-pages@v4
         id: deployment
+  webmentions:
+    needs: deploy
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/cache/restore@v4
+        with:
+          path: .webmention-state
+          key: webmentions-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            webmentions-
+      - run: python3 -m pip install requests
+      - run: python3 scripts/send-webmentions.py
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: .webmention-state
+          key: webmentions-${{ github.run_id }}-${{ github.run_attempt }}
