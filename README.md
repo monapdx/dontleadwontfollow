@@ -25,6 +25,15 @@ The website itself is an experiment in modular design. Rather than settling on a
 
 Each mutation presents the same content through a different visual language. Animated SVG banners and interactive details give each design a life of its own. The selected mutation is remembered locally between visits.
 
+## 𝐀𝐑𝐄𝐀𝐒 𝐎𝐅 𝐈𝐍𝐓𝐄𝐑𝐄𝐒𝐓
+
+-  𝐈𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐚𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭𝐮𝐫𝐞
+-  𝐅𝐫𝐨𝐧𝐭𝐞𝐧𝐝 𝐝𝐞𝐬𝐢𝐠𝐧
+-  𝐒𝐦𝐚𝐥𝐥 𝐰𝐞𝐛
+-  𝐒𝐢𝐧𝐠𝐢𝐧𝐠 𝐤𝐚𝐫𝐚𝐨𝐤𝐞
+-  𝐂𝐫𝐞𝐚𝐭𝐢𝐯𝐞 𝐰𝐫𝐢𝐭𝐢𝐧𝐠
+-  𝐈𝐧𝐝𝐢𝐞 𝐠𝐚𝐦𝐞𝐬
+
 ## 𝐔𝐍𝐃𝐄𝐑 𝐓𝐇𝐄 𝐇𝐎𝐎𝐃
 
 - HTML, CSS and vanilla JavaScript
