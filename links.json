@@ -3,11 +3,6 @@
     "category": "Development",
     "links": [
       {
-        "name": "GitHub Desktop",
-        "url": "https://desktop.github.com/",
-        "description": "Graphical interface for Git and GitHub."
-      },
-      {
         "name": "ChatGPT",
         "url": "https://chatgpt.com/",
         "description": "AI assistant for brainstorming, research, writing and coding."
