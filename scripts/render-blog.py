@@ -18,7 +18,7 @@ for entry in sorted(entries, key=lambda e: e["date"], reverse=True):
     label = escape(lines.pop(0)) if marker else date
     end = '<div class="entry-marker">' + escape(lines.pop()) + '</div>' if marker else ""
     body = escape("\n".join(lines))
-    articles.append(f'<article class="h-entry" id="{ident}"><a class="u-url permalink" href="{url}"><time class="dt-published" datetime="{date}">{label}</time></a><p class="e-content">{body}</p>{end}</article>')
+    articles.append(f'<article class="h-entry" id="{ident}"><a class="u-url permalink" href="{url}"><time class="dt-published" datetime="{date}">{label}</time></a><p class="e-content">{body}</p>{end}<span class="p-author h-card" hidden><a class="p-name u-url" href="https://dontleadwontfollow.com/">Ash</a></span></article>')
 content = "\n".join(articles) or '<p class="empty">Nothing posted yet.</p>'
 html, count = re.subn(r'(<section id="entries"[^>]*>).*?(</section>)', lambda m: m[1] + content + m[2], html, count=1, flags=re.S)
 assert count == 1
