@@ -26,13 +26,7 @@
   },
   {
     "category": "Writing & organization",
-    "links": [
-      {
-        "name": "Obsidian",
-        "url": "https://obsidian.md/",
-        "description": "Local Markdown notes and knowledge management."
-      }
-    ]
+    "links": []
   },
   {
     "category": "Audio & video",
