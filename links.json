@@ -1,23 +1,73 @@
 [
   {
     "category": "Development",
-    "links": []
+    "links": [
+      {
+        "name": "Notepad++",
+        "url": "https://notepad-plus-plus.org/",
+        "description": "Lightweight source code and text editor for Windows."
+      },
+      {
+        "name": "GitHub Desktop",
+        "url": "https://desktop.github.com/",
+        "description": "Graphical interface for Git and GitHub."
+      }
+    ]
   },
   {
     "category": "Design & graphics",
-    "links": []
+    "links": [
+      {
+        "name": "GIMP",
+        "url": "https://www.gimp.org/",
+        "description": "Free and open-source image editor."
+      }
+    ]
   },
   {
     "category": "Writing & organization",
-    "links": []
+    "links": [
+      {
+        "name": "Obsidian",
+        "url": "https://obsidian.md/",
+        "description": "Local Markdown notes and knowledge management."
+      },
+      {
+        "name": "Espanso",
+        "url": "https://espanso.org/",
+        "description": "Open-source, cross-platform text expander."
+      }
+    ]
   },
   {
     "category": "Audio & video",
-    "links": []
+    "links": [
+      {
+        "name": "OBS Studio",
+        "url": "https://obsproject.com/",
+        "description": "Screen recording and live streaming."
+      },
+      {
+        "name": "ScreenToGif",
+        "url": "https://www.screentogif.com/",
+        "description": "Screen capture and animated GIF editing."
+      },
+      {
+        "name": "Audacity",
+        "url": "https://www.audacityteam.org/",
+        "description": "Audio recording and editing."
+      }
+    ]
   },
   {
     "category": "Web resources",
-    "links": []
+    "links": [
+      {
+        "name": "Discord",
+        "url": "https://discord.com/",
+        "description": "Community chat and communication."
+      }
+    ]
   },
   {
     "category": "Miscellaneous",
