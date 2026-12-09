@@ -1,0 +1,52 @@
+name: Link Exchange
+description: Let's bring back the old-school web, one reciprocal link at a time.
+title: "Link Exchange: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have a personal website, indie blog, or little corner of the internet? Let's exchange links!
+
+        Submit your site for consideration on [Don't Lead. Won't Follow.](https://dontleadwontfollow.com/links.html). No follower counts or traffic requirements.
+  - type: input
+    id: site-name
+    attributes:
+      label: Website name
+      placeholder: My little corner of the web
+    validations:
+      required: true
+  - type: input
+    id: site-url
+    attributes:
+      label: Website URL
+      placeholder: https://example.com/
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Tell me about your site
+      description: A short description I can use alongside your link.
+    validations:
+      required: true
+  - type: input
+    id: reciprocal
+    attributes:
+      label: Reciprocal link
+      description: Where have you linked (or where do you plan to link) to Don't Lead. Won't Follow.?
+      placeholder: https://example.com/links
+  - type: input
+    id: button
+    attributes:
+      label: 88×31 button (optional)
+      description: Direct URL to your site's button, if you have one.
+      placeholder: https://example.com/button.gif
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else?
+      description: Introduce yourself or leave a note.
+  - type: markdown
+    attributes:
+      value: |
+        You can find my site buttons on [Links Worth Visiting](https://dontleadwontfollow.com/links.html). A plain text link is equally welcome. Submissions are reviewed manually.
