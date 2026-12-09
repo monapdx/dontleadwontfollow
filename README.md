@@ -1,6 +1,6 @@
 # 𝐃𝐎𝐍'𝐓 𝐋𝐄𝐀𝐃. 𝐖𝐎𝐍'𝐓 𝐅𝐎𝐋𝐋𝐎𝐖
 
-**A collection of things that didn't need to exist, but do anyway.**
+𝐴 𝑐𝑜𝑙𝑙𝑒𝑐𝑡𝑖𝑜𝑛 𝑜𝑓 𝑡ℎ𝑖𝑛𝑔𝑠 𝑡ℎ𝑎𝑡 𝑑𝑖𝑑𝑛'𝑡 𝑛𝑒𝑒𝑑 𝑡𝑜 𝑒𝑥𝑖𝑠𝑡, 𝑏𝑢𝑡 𝑑𝑜 𝑎𝑛𝑦𝑤𝑎𝑦.
 
 <img src="https://raw.githubusercontent.com/monapdx/dontleadwontfollow/acb43143a5ee5ff9f4e06a7213d2c119282c1559/dontleadwontfollow-animated.svg">
 
