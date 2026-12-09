@@ -13,7 +13,7 @@ An independent internet territory by [Ash](https://github.com/monapdx). Part por
 
 No particular order. No particular destination.
 
-## Same information. Different arrangement.
+𝑺𝒂𝒎𝒆 𝒊𝒏𝒇𝒐𝒓𝒎𝒂𝒕𝒊𝒐𝒏. 𝑺𝒆𝒗𝒆𝒓𝒂𝒍 𝒎𝒖𝒕𝒂𝒕𝒊𝒐𝒏𝒔.
 
 The website itself is an experiment in modular design. Rather than settling on a single visual identity, it offers three interchangeable design systems, accessible through the **MUTATE** button.
 
