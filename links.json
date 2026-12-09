@@ -11,7 +11,13 @@
   },
   {
     "category": "Design & graphics",
-    "links": []
+    "links": [
+      {
+        "name": "EZGIF",
+        "url": "https://ezgif.com/",
+        "description": ""
+      }
+    ]
   },
   {
     "category": "Writing & organization",
