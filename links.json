@@ -72,5 +72,20 @@
   {
     "category": "Miscellaneous",
     "links": []
+  },
+  {
+    "category": "AI tools",
+    "links": [
+      {
+        "name": "ChatGPT",
+        "url": "https://chatgpt.com/",
+        "description": "AI assistant for brainstorming, research, writing and coding."
+      },
+      {
+        "name": "Cursor",
+        "url": "https://cursor.com/",
+        "description": "AI-powered code editor."
+      }
+    ]
   }
 ]
