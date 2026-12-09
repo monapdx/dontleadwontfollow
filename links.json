@@ -61,13 +61,7 @@
   },
   {
     "category": "Web resources",
-    "links": [
-      {
-        "name": "Discord",
-        "url": "https://discord.com/",
-        "description": "Community chat and communication."
-      }
-    ]
+    "links": []
   },
   {
     "category": "Miscellaneous",
