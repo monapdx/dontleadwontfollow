@@ -27,6 +27,8 @@ Each mutation presents the same content through a different visual language. Ani
 
 ## 𝐑𝐄𝐉𝐄𝐂𝐓 𝐓𝐇𝐄 𝐏𝐑𝐄𝐌𝐈𝐒𝐄
 
+## 𝐌𝐎𝐃𝐔𝐋𝐀𝐑 𝐌𝐔𝐓𝐀𝐓𝐈𝐎𝐍𝐒
+
 ## 𝐀𝐑𝐄𝐀𝐒 𝐎𝐅 𝐈𝐍𝐓𝐄𝐑𝐄𝐒𝐓
 
 -  𝐈𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐚𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭𝐮𝐫𝐞
