@@ -15,7 +15,13 @@
   },
   {
     "category": "Writing & organization",
-    "links": []
+    "links": [
+      {
+        "name": "Library of Babel",
+        "url": "https://libraryofbabel.info/",
+        "description": ""
+      }
+    ]
   },
   {
     "category": "Audio & video",
