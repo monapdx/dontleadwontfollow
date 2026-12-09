@@ -13,11 +13,6 @@
         "description": "AI assistant for brainstorming, research, writing and coding."
       },
       {
-        "name": "Cursor",
-        "url": "https://cursor.com/",
-        "description": "AI-powered code editor."
-      },
-      {
         "name": ".dotfiles – one to rule them all",
         "url": "https://sirlisko.com/blog/dotfiles-one-to-rule-them-all",
         "description": "Luca Lischetti’s guide to managing and syncing development environment configuration with a dotfiles repository."
