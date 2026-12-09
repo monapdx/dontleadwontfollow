@@ -31,11 +31,6 @@
         "name": "Obsidian",
         "url": "https://obsidian.md/",
         "description": "Local Markdown notes and knowledge management."
-      },
-      {
-        "name": "Espanso",
-        "url": "https://espanso.org/",
-        "description": "Open-source, cross-platform text expander."
       }
     ]
   },
