@@ -25,6 +25,8 @@ The website itself is an experiment in modular design. Rather than settling on a
 
 Each mutation presents the same content through a different visual language. Animated SVG banners and interactive details give each design a life of its own. The selected mutation is remembered locally between visits.
 
+## 𝐑𝐄𝐉𝐄𝐂𝐓 𝐓𝐇𝐄 𝐏𝐑𝐄𝐌𝐈𝐒𝐄
+
 ## 𝐀𝐑𝐄𝐀𝐒 𝐎𝐅 𝐈𝐍𝐓𝐄𝐑𝐄𝐒𝐓
 
 -  𝐈𝐧𝐟𝐨𝐫𝐦𝐚𝐭𝐢𝐨𝐧 𝐚𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭𝐮𝐫𝐞
