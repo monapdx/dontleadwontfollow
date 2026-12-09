@@ -70,6 +70,12 @@
   },
   {
     "category": "Sexuality",
-    "links": []
+    "links": [
+      {
+        "name": "Human Sex Map",
+        "url": "https://www.humansexmap.com/",
+        "description": ""
+      }
+    ]
   }
 ]
