@@ -23,6 +23,7 @@ jobs:
           mkdir -p _site
           cp *.html *.json *.xml CNAME _site/
           cp -R assets _site/
+      - run: python3 scripts/render-blog.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
