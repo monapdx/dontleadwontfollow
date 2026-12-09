@@ -3,11 +3,6 @@
     "category": "Development",
     "links": [
       {
-        "name": "Notepad++",
-        "url": "https://notepad-plus-plus.org/",
-        "description": "Lightweight source code and text editor for Windows."
-      },
-      {
         "name": "GitHub Desktop",
         "url": "https://desktop.github.com/",
         "description": "Graphical interface for Git and GitHub."
