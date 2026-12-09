@@ -25,24 +25,6 @@ The website itself is an experiment in modular design. Rather than settling on a
 
 Each mutation presents the same content through a different visual language. Animated SVG banners and interactive details give each design a life of its own. The selected mutation is remembered locally between visits.
 
-## Things I've made.
-
-- **Contraptions** — Tools, widgets and generators for oddly specific problems.
-- **Alternative Systems** — Languages, frameworks and methods for organizing information and constructing worlds.
-- **Playable Things** — Games, interactive fiction and experiments in choice.
-- **Rabbit Holes** — Internet curiosities and discoveries.
-- **Mental Debris** — Essays, opinions and observations that refuse to fit neatly into categories.
-- **Creative Cycle** — Create. Publish. Remix. Start over.
-- **Spare Parts** — Reusable code and creative resources.
-- **Mutations** — Things made from other things.
-
-## Selected projects
-
-- [Frontend Widgets](https://github.com/monapdx/Frontend-Widgets) — A collection of frontend components and experiments.
-- [The Papertrail Method](https://github.com/monapdx/The-Papertrail-Method) — A systems-oriented approach to constructing fictional worlds through their artifacts.
-- [MML](https://www.npmjs.com/package/@monapdx/mml) — Modular Markup Language.
-- [Awesome Weird Web](https://github.com/monapdx/Awesome-Weird-Web) — A curated collection of unusual corners of the internet.
-
 ## Under the hood
 
 - HTML, CSS and vanilla JavaScript
