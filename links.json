@@ -79,6 +79,12 @@
   },
   {
     "category": "Tests & Quizzes",
-    "links": []
+    "links": [
+      {
+        "name": "GapMinder",
+        "url": "https://www.gapminder.org/",
+        "description": ""
+      }
+    ]
   }
 ]
