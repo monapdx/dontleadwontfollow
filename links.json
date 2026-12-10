@@ -84,6 +84,11 @@
         "name": "GapMinder",
         "url": "https://www.gapminder.org/",
         "description": ""
+      },
+      {
+        "name": "Can't Unsee",
+        "url": "https://cantunsee.space/",
+        "description": ""
       }
     ]
   }
