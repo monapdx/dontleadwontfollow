@@ -79,6 +79,11 @@
         "name": "Atlas Obscura",
         "url": "https://www.atlasobscura.com/",
         "description": ""
+      },
+      {
+        "name": "Gumroad",
+        "url": "https://gumroad.com/",
+        "description": ""
       }
     ]
   },
