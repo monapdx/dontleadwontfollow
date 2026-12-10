@@ -54,6 +54,11 @@
         "name": "Hyperlink Academy",
         "url": "https://hyperlink.academy/",
         "description": ""
+      },
+      {
+        "name": "yt-dlp",
+        "url": "https://github.com/yt-dlp/yt-dlp",
+        "description": ""
       }
     ]
   },
