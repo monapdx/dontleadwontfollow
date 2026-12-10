@@ -59,6 +59,11 @@
         "name": "yt-dlp",
         "url": "https://github.com/yt-dlp/yt-dlp",
         "description": ""
+      },
+      {
+        "name": "Does the Dog Die?",
+        "url": "https://www.doesthedogdie.com/",
+        "description": ""
       }
     ]
   },
