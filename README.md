@@ -17,7 +17,7 @@ No particular order. No particular destination.
 
 The website itself is an experiment in modular design. Rather than settling on a single visual identity, it offers three interchangeable design systems, accessible through the **MUTATE** button.
 
-| Mutation | Design |
+| 𝐌𝐔𝐓𝐀𝐓𝐈𝐎𝐍 | 𝐃𝐄𝐒𝐈𝐆𝐍 |
 | --- | --- |
 | 𝟎𝟎𝟏 / 𝐀𝐏𝐏𝐀𝐑𝐀𝐓𝐔𝐒 | Dark technical grids, monochrome imagery, wireframes and digital interference. |
 | 𝟎𝟎𝟐 / 𝐌𝐀𝐍𝐈𝐅𝐄𝐒𝐓𝐎 | Editorial collage, blackletter typography, paper textures and red accents |
