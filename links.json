@@ -1,7 +1,13 @@
 [
   {
     "category": "Development",
-    "links": []
+    "links": [
+      {
+        "name": "Web Field Manual",
+        "url": "https://webfieldmanual.com/",
+        "description": ""
+      }
+    ]
   },
   {
     "category": "Design & graphics",
