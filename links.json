@@ -180,6 +180,11 @@
         "name": "Uncommon Web",
         "url": "https://webdev.teknium.io/",
         "description": ""
+      },
+      {
+        "name": "Stash",
+        "url": "https://stash.cool/",
+        "description": ""
       }
     ]
   },
