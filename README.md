@@ -19,9 +19,9 @@ The website itself is an experiment in modular design. Rather than settling on a
 
 | Mutation | Design |
 | --- | --- |
-| 001 / Manifesto | Editorial collage, blackletter typography, paper textures and red accents. |
-| 002 / Apparatus | Dark technical grids, monochrome imagery, wireframes and digital interference. |
-| 003 / Anomaly | Retro computer windows, electric colors and surreal internet ephemera. |
+| 𝟎𝟎𝟏 / 𝐀𝐏𝐏𝐀𝐑𝐀𝐓𝐔𝐒 | Dark technical grids, monochrome imagery, wireframes and digital interference. |
+| 𝟎𝟎𝟐 / 𝐌𝐀𝐍𝐈𝐅𝐄𝐒𝐓𝐎 | Editorial collage, blackletter typography, paper textures and red accents |
+| 𝟎𝟎𝟑 / 𝐀𝐍𝐎𝐌𝐀𝐋𝐘 | Retro computer windows, electric colors and surreal internet ephemera. |
 
 Each mutation presents the same content through a different visual language. Animated SVG banners and interactive details give each design a life of its own. The selected mutation is remembered locally between visits.
 
