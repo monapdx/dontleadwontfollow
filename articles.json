@@ -1,0 +1,18 @@
+[
+  {
+    "id": "001",
+    "slug": "no-fucking-cms",
+    "title": "Your Personal Website Does Not Need a Fucking CMS",
+    "summary": "A manifesto against the unnecessary industrialization of personal publishing.",
+    "topics": [
+      "Technology",
+      "Independence",
+      "The Web"
+    ],
+    "date": "2026-12-11",
+    "updated": "",
+    "featured": true,
+    "url": "/no-fucking-cms.html",
+    "body": ""
+  }
+]
