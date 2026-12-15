@@ -51,6 +51,21 @@
         "name": "Glyph Drawing Club",
         "url": "https://glyphdrawing.club/",
         "description": ""
+      },
+      {
+        "name": "Monster Mash",
+        "url": "https://monstermash.zone/",
+        "description": "Turn flat sketches into animated 3D models."
+      },
+      {
+        "name": "ASCIIFlow",
+        "url": "https://asciiflow.com/#/",
+        "description": "Draw diagrams using ASCII characters."
+      },
+      {
+        "name": "Broider",
+        "url": "https://maxbittker.github.io/broider/",
+        "description": "Create pixel-art borders for websites."
       }
     ]
   },
@@ -96,12 +111,33 @@
         "name": "TuesdayJS",
         "url": "https://kirilllive.github.io/tuesday-js/#en",
         "description": ""
+      },
+      {
+        "name": "Applied Poetics",
+        "url": "https://appliedpoetics.org/",
+        "description": "A laboratory for constrained and experimental writing."
+      },
+      {
+        "name": "Domino",
+        "url": "https://kool.tools/domino/",
+        "description": "Arrange fragments of thought into spatial collages and mind maps."
+      },
+      {
+        "name": "Vulgarlang",
+        "url": "https://www.vulgarlang.com/",
+        "description": "Generate constructed languages for fictional worlds."
       }
     ]
   },
   {
     "category": "Audio & video",
-    "links": []
+    "links": [
+      {
+        "name": "Patatap",
+        "url": "https://patatap.com/",
+        "description": "Turn keyboard presses into sounds and animations."
+      }
+    ]
   },
   {
     "category": "Web resources",
@@ -190,6 +226,11 @@
         "name": "Stash",
         "url": "https://stash.cool/",
         "description": ""
+      },
+      {
+        "name": "WeirdKit",
+        "url": "https://www.weirdkit.com/",
+        "description": "An index of unconventional creative tools."
       }
     ]
   },
@@ -305,6 +346,51 @@
         "name": "Obscure Browser Games",
         "url": "https://burgerfun.ca/obscure-browser-games/",
         "description": ""
+      }
+    ]
+  },
+  {
+    "category": "Independent Web",
+    "links": [
+      {
+        "name": "Wiby",
+        "url": "https://wiby.me/",
+        "description": "A search engine for the classic, non-commercial web."
+      },
+      {
+        "name": "URL Roulette",
+        "url": "https://urlroulette.net/",
+        "description": "Discover random, human-curated websites."
+      },
+      {
+        "name": "One HTML Page Challenge",
+        "url": "https://onehtmlpagechallenge.com/",
+        "description": "Creative websites built within the constraints of a single HTML file."
+      },
+      {
+        "name": "Minus",
+        "url": "https://minus.social/",
+        "description": "An experimental social network with a finite posting limit."
+      },
+      {
+        "name": "A Website Is A Room",
+        "url": "https://a-website-is-a-room.net/",
+        "description": "An exploration of websites as personal spaces."
+      }
+    ]
+  },
+  {
+    "category": "Internet Art & Curiosities",
+    "links": [
+      {
+        "name": "Tetrageddon",
+        "url": "https://tetrageddon.com/",
+        "description": "Experimental games, digital art and internet absurdity."
+      },
+      {
+        "name": "Play",
+        "url": "https://play.ertdfgcvb.xyz/",
+        "description": "Interactive generative graphics and text-mode experiments."
       }
     ]
   }
