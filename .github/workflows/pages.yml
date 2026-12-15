@@ -24,6 +24,7 @@ jobs:
           cp *.html *.json *.xml CNAME _site/
           cp -R assets _site/
       - run: python3 scripts/render-blog.py
+      - run: python3 scripts/render-ethos.py
       - run: python3 -m pip install requests
       - run: python3 scripts/send-webmentions.py --render
       - uses: actions/upload-pages-artifact@v3
