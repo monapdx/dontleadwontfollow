@@ -1,17 +1,15 @@
 import json, html, re
 from pathlib import Path
+from markdown_it import MarkdownIt
 from urllib.parse import quote
 root=Path('_site')
 items=json.loads(Path('articles.json').read_text())
 template=Path('ethos.html').read_text()
 esc=lambda x:html.escape(str(x),quote=True)
 def url(a): return a.get('url') or '/ethos/'+quote(a['slug'])+'.html'
+markdown = MarkdownIt('commonmark', {'html': False}).enable(['table', 'strikethrough'])
 def body(s):
-    out=[]
-    for p in re.split(r'\n\s*\n',s.strip()):
-        if p.startswith('## '): out.append('<h2>'+esc(p[3:])+'</h2>')
-        elif p: out.append('<p>'+esc(p)+'</p>')
-    return ''.join(out)
+    return markdown.render(s)
 def row(a):
     return '<a class="entry" data-topics="'+esc(json.dumps(a['topics']))+'" href="'+esc(url(a))+'"><strong>'+esc(a['id'])+'</strong><span>'+esc(a['title'])+'<small>'+esc(' · '.join(a['topics']))+'</small></span>→</a>'
 featured=next((a for a in items if a.get('featured')),None)
