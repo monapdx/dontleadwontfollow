@@ -5,6 +5,7 @@ from urllib.parse import quote, urljoin, urlsplit
 from datetime import date, datetime, timezone
 from email.utils import format_datetime
 import xml.etree.ElementTree as ET
+from webmention_links import render_mentions, article_url, LOCAL_HOSTS
 root=Path('_site')
 items=json.loads(Path('articles.json').read_text())
 template=Path('ethos.html').read_text()
@@ -22,9 +23,26 @@ page=template.replace('<div id="featured"></div>','<div id="featured">'+feature+
 page=page.replace('</body>',"""<script>document.querySelectorAll('#topics button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#topics button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.entry').forEach(x=>x.hidden=b.textContent!=='All'&&!JSON.parse(x.dataset.topics).includes(b.textContent));});</script></body>""").replace('</style>','[hidden]{display:none!important}</style>',1)
 (root/'ethos.html').write_text(page)
 for a in items:
-    if a.get('url'): continue
+    if a.get('url'):
+        related = render_mentions(a)
+        if related:
+            permalink = urlsplit(article_url(a))
+            dest = root / permalink.path.lstrip('/')
+            if (permalink.hostname not in LOCAL_HOSTS
+                    or root.resolve() not in dest.resolve().parents
+                    or not dest.is_file()):
+                raise ValueError('Webmention links require a local standalone article')
+            page_text = dest.read_text(encoding='utf-8')
+            if '<div class="e-content">' not in page_text:
+                raise ValueError('Standalone article is missing e-content')
+            page_text, count = re.subn(r'(</div>\s*</article>)', lambda m: related+m[1],
+                                       page_text, count=1)
+            if count != 1:
+                raise ValueError('Could not insert Webmention links into standalone article')
+            dest.write_text(page_text, encoding='utf-8')
+        continue
     if not re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*',a['slug']): raise ValueError('Invalid slug')
-    article='<main class="article-body"><a href="/ethos.html">← Ethos</a><article class="h-entry"><small>ETHOS / '+esc(a['id'])+'</small><h1 class="p-name">'+esc(a['title'])+'</h1><p class="p-summary">'+esc(a['summary'])+'</p><p>By <a class="p-author h-card" href="/">Ash</a> · <time class="dt-published">'+esc(a['date'])+'</time></p>'+('<p>Revised <time class="dt-updated">'+esc(a['updated'])+'</time></p>' if a.get('updated') else '')+'<a class="u-url" href="'+esc(url(a))+'">Permalink</a><div class="e-content">'+body(a['body'])+'</div></article><section id="webmentions" class="wm-section" hidden></section></main>'
+    article='<main class="article-body"><a href="/ethos.html">← Ethos</a><article class="h-entry"><small>ETHOS / '+esc(a['id'])+'</small><h1 class="p-name">'+esc(a['title'])+'</h1><p class="p-summary">'+esc(a['summary'])+'</p><p>By <a class="p-author h-card" href="/">Ash</a> · <time class="dt-published">'+esc(a['date'])+'</time></p>'+('<p>Revised <time class="dt-updated">'+esc(a['updated'])+'</time></p>' if a.get('updated') else '')+'<a class="u-url" href="'+esc(url(a))+'">Permalink</a><div class="e-content">'+body(a['body'])+render_mentions(a)+'</div></article><section id="webmentions" class="wm-section" hidden></section></main>'
     p=re.sub(r'<main id="main">.*?</main>',lambda _:article,template,flags=re.S).replace('Ethos // DLWF',esc(a['title'])+' // DLWF').replace('https://dontleadwontfollow.com/ethos.html','https://dontleadwontfollow.com'+url(a)).replace('href="./"','href="/"').replace('href="./feed.json"','href="/feed.json"').replace('</body>','<script defer src="/assets/webmentions.js"></script></body>')
     dest=root/url(a).lstrip('/');dest.parent.mkdir(exist_ok=True);dest.write_text(p)
 
@@ -47,7 +65,7 @@ def absolute_links(rendered, permalink):
 
 def feed_body(a, permalink):
     if a.get('body'):
-        rendered = body(a['body'])
+        rendered = body(a['body']) + render_mentions(a)
     else:
         # Older Ethos posts can be standalone HTML rather than Markdown.
         path = root / urlsplit(permalink).path.lstrip('/')
