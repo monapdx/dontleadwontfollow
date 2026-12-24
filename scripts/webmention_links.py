@@ -1,5 +1,8 @@
 """Explicit outgoing Webmention links shared by the renderers and sender."""
+from collections import Counter
+from hashlib import sha256
 from html import escape
+from itertools import groupby
 from urllib.parse import quote, urljoin, urlsplit
 
 BASE = "https://dontleadwontfollow.com/"
@@ -60,3 +63,55 @@ def outgoing_pairs(posts, articles):
                 continue
             for target, _label, _relation in mentions(entry):
                 yield source, target
+
+
+# Directory entries get real static permalinks so receivers can identify the
+# particular recommendation, not just the page containing hundreds of links.
+def directory_entries(groups):
+    seen = Counter()
+    for group in groups:
+        category = group["category"]
+        for link in group["links"]:
+            target = urljoin(BASE, link["url"])
+            info = urlsplit(target)
+            if info.scheme not in ("http", "https") or not info.hostname:
+                continue
+            ident = "link-" + sha256((category + "\0" + target).encode()).hexdigest()[:24]
+            seen[ident] += 1
+            if seen[ident] > 1:
+                ident += "-" + str(seen[ident])
+            yield category, link, target, ident
+
+
+def directory_html(groups):
+    sections = []
+    for category, entries in groupby(directory_entries(groups), key=lambda entry: entry[0]):
+        items = []
+        for _, link, target, ident in entries:
+            relation = link.get("webmentionRelationship", "mention")
+            cls = RELATIONSHIPS.get(relation, RELATIONSHIPS["mention"])[1]
+            name = escape(link["name"])
+            source = BASE + "links.html#" + ident
+            desc = '<p class="p-summary">' + escape(link["description"]) + '</p>' if link.get("description") else ""
+            items.append('<li><article class="h-entry" id="' + ident + '">'
+                         '<a class="p-name' + (' ' + cls if cls else '') + '" href="'
+                         + escape(target, quote=True) + '">' + name + ' ↗</a>'
+                         '<a class="u-url" href="' + source + '" hidden>Permalink</a>'
+                         + desc + '<span class="p-author h-card" hidden><a class="p-name u-url" href="'
+                         + BASE + '">Ash</a></span></article></li>')
+        sections.append("<section><h2>" + escape(category) + "</h2><ul>" + "".join(items) + "</ul></section>")
+    return "".join(sections) or "The collection is taking shape."
+
+
+def directory_notifications(groups):
+    """Return opt-in permalink pairs and targets eligible for legacy automation."""
+    explicit, legacy = {}, set()
+    for _, link, target, ident in directory_entries(groups):
+        info = urlsplit(target)
+        if info.hostname in LOCAL_HOSTS or info.username is not None or info.password is not None:
+            continue
+        if link.get("sendWebmention") is True:
+            explicit.setdefault(target, (BASE + "links.html#" + ident, target))
+        elif "sendWebmention" not in link:
+            legacy.add(target)
+    return set(explicit.values()), legacy - explicit.keys()

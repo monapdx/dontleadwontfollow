@@ -2,7 +2,7 @@ import json, re, subprocess, sys
 from pathlib import Path
 from html import escape
 from urllib.parse import urljoin, urlsplit, unquote
-from webmention_links import outgoing_pairs
+from webmention_links import outgoing_pairs, directory_html, directory_notifications
 from html.parser import HTMLParser
 import requests
 
@@ -21,13 +21,28 @@ def pairs(commit):
         for link in group["links"]:
             result[(BASE+"links.html",urljoin(BASE,link["url"]))]=link["name"]
     return {k:v for k,v in result.items() if urlsplit(k[1]).scheme in ("http","https") and urlsplit(k[1]).hostname not in ("dontleadwontfollow.com","www.dontleadwontfollow.com")}
-def render(current):
-    for source,file in [(BASE,"index.html"),(BASE+"links.html","links.html")]:
-        p=Path("_site")/file
-        links="".join('<li><a href="'+escape(target,quote=True)+'">'+escape(name)+'</a></li>' for (src,target),name in current.items() if src==source)
-        html=p.read_text(encoding="utf-8")
-        html=html.replace("</main>",'<noscript><section><h2>Links</h2><ul>'+links+'</ul></section></noscript></main>',1)
-        p.write_text(html,encoding="utf-8")
+def render(current, groups):
+    p=Path("_site/index.html")
+    links="".join('<li><a href="'+escape(target,quote=True)+'">'+escape(name)+'</a></li>' for (src,target),name in current.items() if src==BASE)
+    html=p.read_text(encoding="utf-8")
+    html=html.replace("</main>",'<noscript><section><h2>Links</h2><ul>'+links+'</ul></section></noscript></main>',1)
+    p.write_text(html,encoding="utf-8")
+
+    # Render the link directory as real HTML for JS-free readers and Webmentions.
+    p=Path("_site/links.html")
+    html=p.read_text(encoding="utf-8")
+    html,count=re.subn(r'(<div id="directory"[^>]*>).*?(</div>)',
+                       lambda m:m[1]+directory_html(groups)+m[2],html,count=1,flags=re.S)
+    assert count==1, "Missing link directory container"
+    html,count=re.subn(r"\(async\(\)=>\{const root=document.getElementById\('directory'\).*?\}\)\(\);",
+                       "",html,count=1,flags=re.S)
+    assert count==1, "Missing client-side directory loader"
+    p.write_text(html,encoding="utf-8")
+
+
+def is_directory_source(source):
+    return source.split("#",1)[0] == BASE+"links.html"
+
 
 class Discovery(HTMLParser):
     endpoint=None
@@ -98,23 +113,34 @@ def send_one(session, source, target):
 
 def main():
     current = pairs("HEAD")
+    groups = json.loads(Path("links.json").read_text(encoding="utf-8"))
     if "--render" in sys.argv:
-        render(current)
+        render(current, groups)
         return
     # Keep the existing baseline exclusions for homepage/link-directory entries.
     # Blog entries are opt-in and therefore do not need a historical baseline.
     posts = json.loads(Path("updates.json").read_text(encoding="utf-8"))
     articles = json.loads(Path("articles.json").read_text(encoding="utf-8"))
-    pending = (set(current) - set(pairs(BASELINE))) | set(outgoing_pairs(posts, articles))
+    explicit, legacy = directory_notifications(groups)
+    old_pending = {pair for pair in set(current) - set(pairs(BASELINE))
+                   if not is_directory_source(pair[0]) or pair[1] in legacy}
+    pending = old_pending | explicit | set(outgoing_pairs(posts, articles))
     ledger = Path(".webmention-state/sent.json")
     ledger.parent.mkdir(exist_ok=True)
     sent = set(tuple(x) for x in json.loads(ledger.read_text())) if ledger.exists() else set()
+    # A previously accepted directory notification (even using the old page URL)
+    # suppresses a second notification from a newly configured entry permalink.
+    directory_sent = {target for source,target in sent if is_directory_source(source)}
     with requests.Session() as session:
         session.headers["User-Agent"] = "DLWF-Webmention/1.0"
         for source, target in sorted(pending - sent):
+            if is_directory_source(source) and target in directory_sent:
+                continue
             try:
                 if send_one(session, source, target):
                     sent.add((source, target))
+                    if is_directory_source(source):
+                        directory_sent.add(target)
                     ledger.write_text(json.dumps(sorted(sent), indent=2))
             except (requests.RequestException, ValueError) as exc:
                 print("Deferred:", target, str(exc))
