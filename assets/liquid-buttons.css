@@ -1,6 +1,6 @@
 /* Liquid-wave buttons — inspired by https://codepen.io/fliseno1k/pen/WNboLBy
    Keep the existing button dimensions and native behavior. */
-body :is(#mutate, button, a.nav-button, a.blog-link, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button)) {
+body :is(#mutate, button, a.nav-button, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button)) {
   position: relative;
   isolation: isolate;
   overflow: hidden;
@@ -12,8 +12,8 @@ body :is(#mutate, button, a.nav-button, a.blog-link, a.rss-subscribe, a.read):no
   box-shadow: inset 0 0 14px rgba(0, 0, 0, .22);
   text-decoration: none;
 }
-body :is(#mutate, button, a.nav-button, a.blog-link, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button))::before,
-body :is(#mutate, button, a.nav-button, a.blog-link, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button))::after {
+body :is(#mutate, button, a.nav-button, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button))::before,
+body :is(#mutate, button, a.nav-button, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button))::after {
   content: "";
   position: absolute;
   z-index: -1;
@@ -27,7 +27,7 @@ body :is(#mutate, button, a.nav-button, a.blog-link, a.rss-subscribe, a.read):no
   animation: dlwf-liquid-roll 5s linear infinite;
   transition: bottom .5s ease;
 }
-body :is(#mutate, button, a.nav-button, a.blog-link, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button))::after {
+body :is(#mutate, button, a.nav-button, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button))::after {
   bottom: calc(100% - 16px);
   border-radius: 47% 44% 45% 46%;
   background: #14141480;
@@ -38,15 +38,15 @@ body :is(#mutate, button, a.nav-button, a.blog-link, a.rss-subscribe, a.read):no
   from { transform: translateX(-50%) rotate(0turn); }
   to { transform: translateX(-50%) rotate(1turn); }
 }
-body :is(#mutate, button, a.nav-button, a.blog-link, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button)):is(:hover, :focus-visible, [aria-pressed="true"]) {
+body :is(#mutate, button, a.nav-button, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button)):is(:hover, :focus-visible, [aria-pressed="true"]) {
   color: #fff;
   background: #ff0000;
 }
-body :is(#mutate, button, a.nav-button, a.blog-link, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button)):is(:hover, :focus-visible, [aria-pressed="true"])::before,
-body :is(#mutate, button, a.nav-button, a.blog-link, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button)):is(:hover, :focus-visible, [aria-pressed="true"])::after {
+body :is(#mutate, button, a.nav-button, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button)):is(:hover, :focus-visible, [aria-pressed="true"])::before,
+body :is(#mutate, button, a.nav-button, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button)):is(:hover, :focus-visible, [aria-pressed="true"])::after {
   bottom: calc(100% + 40px);
 }
-body :is(#mutate, button, a.nav-button, a.blog-link, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button)):focus-visible {
+body :is(#mutate, button, a.nav-button, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button)):focus-visible {
   outline: 2px solid var(--fg, #eee);
   outline-offset: 3px;
 }
@@ -55,8 +55,8 @@ body button[aria-pressed="true"] {
   outline-offset: 1px;
 }
 @media (prefers-reduced-motion: reduce) {
-  body :is(#mutate, button, a.nav-button, a.blog-link, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button))::before,
-  body :is(#mutate, button, a.nav-button, a.blog-link, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button))::after {
+  body :is(#mutate, button, a.nav-button, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button))::before,
+  body :is(#mutate, button, a.nav-button, a.rss-subscribe, a.read):not(:where(#close, .pl-controls button))::after {
     animation: none;
     transition: none;
     transform: translateX(-50%);
